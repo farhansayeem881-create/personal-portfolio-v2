@@ -97,6 +97,18 @@
                                    "Web Development",
                                    "Management System"
                                ]
+                  },
+                  {
+                      "title":  "AI Agent",
+                      "type":  "Artificial Intelligence",
+                      "description":  "An AI agent that helps with assignments, homework, research, and writing in two languages.",
+                      "image":  "ai-agent.jpeg",
+                      "tags":  [
+                                   "AI",
+                                   "Research",
+                                   "Writing",
+                                   "Bilingual"
+                               ]
                   }
               ]
 }
